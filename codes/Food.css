@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    background-color: #213378;
+    color: #fff
+}
+    .navbar .navbar-links a {
+        text-decoration: none;
+        color: #fff;
+
+    }
+
+.home {
+    margin-right: 20px;
+}
+
+.restaurant {
+    margin-right: 20px;
+}
+
+.contact {
+
+}
+
+.Picture {
+    width: 100%;
+    height: 500px;
+    background-image: url(Dining.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.Picture h2 {
+    color: #fff;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 15px;
+
+}
+
+.Picture p {
+    color: #fff;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+    button {
+        padding: 15px 20px;
+        background-color: #3c497d;
+        color: #fff;
+        border: none;
+        cursor: pointer;
+        margin-top: 20px;
+        border-radius: 5px;
+    }
+    
+    .description e {  
+    }
+
+    .description .description-write h1 {
+       color: #979bc7;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+    }
+
+    .description .description-write h4 {
+        color: #9b9696;
+        marin-top: 5px;
+    }
+
+    .description .box-container .box1 {
+        background-color: #00ffff;
+        width: 250px;
+        height: 250px;
+        border-radius: 7px;
+    }
+
+.description .box-container .box2 {
+    background-color: #b700ff;
+    width: 250px;
+    height: 250px;
+    border-radius: 7px;
+}
+
+.description .box-container .box3 {
+    background-color: aquamarine;
+    width: 250px;
+    height: 250px;
+    border-radius: 7px;;
+}
+
+.box-container {
+    display: flex;
+    gap: 25px;
+    margin-buttom: 15px;
+}
+
+.description {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    margin-bottom: 20px;
+   
+}
+
+.description .box-container .box1 .h1 {
+    color:#76f1f1
+}
